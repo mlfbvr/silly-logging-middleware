@@ -1,14 +1,14 @@
 {
   "name": "silly-logging-middleware",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "description": "A logging middleware for express so simple it's silly",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "lint": "eslint ."
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mlefebvr/silly-logging-middleware.git"
+    "url": "git+https://github.com/mlfbvr/silly-logging-middleware.git"
   },
   "keywords": [
     "express",
@@ -19,16 +19,20 @@
   "author": "Martin Lefebvre",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/mlefebvr/silly-logging-middleware/issues"
+    "url": "https://github.com/mlfbvr/silly-logging-middleware/issues"
   },
-  "homepage": "https://github.com/mlefebvr/silly-logging-middleware#readme",
+  "homepage": "https://github.com/mlfbvr/silly-logging-middleware#readme",
   "devDependencies": {
-    "eslint": "^7.28.0",
-    "eslint-config-airbnb-base": "^14.2.1",
-    "eslint-plugin-import": "^2.23.4"
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "eslint-plugin-import": "^2.23.4",
+    "express": "^5.3.0",
+    "globals": "^17.15.0"
   },
   "dependencies": {
-    "dotenv": "^10.0.0",
-    "moment-timezone": "^0.5.33"
+    "moment-timezone": "^0.6.6"
+  },
+  "peerDependencies": {
+    "express": "^5.3.0"
   }
 }
